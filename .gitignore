@@ -1,0 +1,23 @@
+# Dataset (se descarga aparte, ver README)
+EuroSAT_RGB/
+EuroSAT_RGB.zip
+
+# Generados por la práctica 2
+checkpoints_p2/
+checkpoints_pre/
+pesos_pre/
+*.weights.h5
+*.pkl
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db

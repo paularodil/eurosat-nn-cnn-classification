@@ -254,7 +254,9 @@ pip install tensorflow numpy matplotlib jupyter
 | `matplotlib` | Curvas de entrenamiento y visualizaciones |
 | `jupyter` | Ejecución de los notebooks |
 
-Se recomienda una **GPU** para la parte B de la práctica 2: con la GPU usada en las prácticas (una NVIDIA GeForce RTX 4050 con 6 GB de memoria), las configuraciones de fine-tuning de ResNet50 con el 50 % de la base tardan entre unos 15 y 50 minutos cada una.
+Se recomienda una **GPU** para la parte B de la práctica 2. Las prácticas se ejecutaron con una **NVIDIA GeForce RTX 4050 Laptop GPU (6 GB)**, y con ella las configuraciones de fine-tuning de ResNet50 con el 50 % de la base tardan entre unos 15 y 50 minutos cada una.
+
+**Entorno utilizado:** Python 3.12.3
 
 **3. Descarga el dataset**
 
